@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filterable Product List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 flex flex-col justify-center items-center">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+<div class="flex justify-center items-center gap-4 my-6">
+    <button class="lowToHigh px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition duration-200 flex items-center gap-2 cursor-pointer">
+        <i class="fas fa-arrow-up"></i>
+        Low To High
+    </button>
+    <button class="HighToLow px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700 transition duration-200 flex items-center gap-2 cursor-pointer">
+        <i class="fas fa-arrow-down"></i>
+        High To Low
+    </button>
+</div>
+<div class="productContainer grid grid-cols-1 md:grid-cols-3 justify-self-center justify-items-center gap-[10px]">
+    <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+  <img src="https://www.sportsa.co.za/cdn/shop/files/SportSA_Shoe_Background_Template_-_2025-07-18T122316.196.jpg?v=1752834478" alt=""  class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+    <h1 class="price font-semibold text-[20px]" data-set="430">Price : 430 Taka</h1>
+  <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">Buy</button>
+    </div>
+    <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+  <img src="https://diamu.com.bd/wp-content/uploads/2024/07/AC-Milan-Home-Kit-2024-25.jpg" alt=""  class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+    <h1 class="price font-semibold text-[20px]" data-set="500">Price : 500 Taka</h1>
+  <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">Buy</button>
+    </div>
+    <div class="w-[250px] h-[350px] border border-gray-200 bg-white rounded-xl shadow-lg overflow-hidden flex flex-col justify-between items-center p-4 transition-transform duration-300 hover:scale-105">
+<img src="https://media.foot-store.com/catalog/product/cache/image/1800x/9df78eab33525d08d6e5fb8d27136e95/a/d/adidas_je6077_1_apparel_photography_front_view_white.jpg" 
+  alt="" class="object-cover w-[200px] h-[200px] rounded-lg shadow-md p-[5px]">
+    <h1 class="price font-semibold text-[20px]" data-set="300">Price : 300 Taka</h1>
+  <button class="buy mt-4 px-6 py-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold rounded-lg shadow-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-400 cursor-pointer">Buy</button>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
